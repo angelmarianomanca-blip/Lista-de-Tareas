@@ -1,0 +1,23 @@
+{
+  "Tareas": [
+    {
+      "id": "_VzcddweCp4",
+      "Id": 1,
+      "Nombre": "Realziar el proyecto de Programacion 3",
+      "Estado": false
+    },
+    {
+      "Id": 2,
+      "Nombre": "Realziar el practico de Metodologia de sistema",
+      "Estado": false,
+      "id": "PlOurDYpMZ8"
+    },
+    {
+      "Id": 3,
+      "Nombre": "Realziar el proyecto de Base de Datos 2",
+      "Estado": false,
+      "id": "YkpcP6q4o4E"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
