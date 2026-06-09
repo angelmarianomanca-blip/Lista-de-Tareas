@@ -1,0 +1,50 @@
+body{
+    margin: 0px;
+    padding: 0px;
+
+}
+header{
+    padding: 20px;
+    padding-left:  140px;
+    background: linear-gradient(to right,#0000,#0003,#0002,#0000,#0000,#0000,#0000,#0000, transparent);
+}
+#tabla{
+    height: 500px;
+    width: 1000px;
+    margin: auto;
+    box-sizing: content-box;
+
+}
+#btnGuardar{
+    display: none;
+}
+.form-group{
+    
+    width: 400px;
+    background:linear-gradient(#0003,transparent);
+margin:  50px auto;
+padding: 20px;
+color: black;
+border-radius: 5px;
+box-shadow: 0 0 40px #0003;
+}
+input{
+    width: 100%;
+    border: none;
+    border-bottom: 3px #0003;
+    border-radius: 3px;
+    margin: 3px;
+    padding: 5px 10px;
+}
+button{margin-top: 20px;
+width: 100%;
+}
+
+.div{
+    padding-top: 15px;
+
+}
+
+label{
+    padding: 5px 5px;
+}
